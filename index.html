@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ed">
+  <meta name="description" content="國小一到三年級的國語、數學、英語闖關練習。">
+  <title>探險列車｜三科闖關練習</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./questions.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="top shell">
+    <button class="brand" type="button" data-view="home"><span class="brand-icon" aria-hidden="true">🚂</span>探險列車</button>
+    <nav aria-label="主要選單">
+      <button type="button" data-view="home">路線圖</button>
+      <button type="button" data-view="review">錯題重練 <span id="review-count" class="count" hidden></span></button>
+      <button type="button" data-view="parents">家長進度</button>
+    </nav>
+  </header>
+  <main id="app" class="shell" tabindex="-1"></main>
+  <footer class="shell">探險列車 <span aria-hidden="true">·</span> 小一至小三原創題庫 <span aria-hidden="true">·</span> 進度儲存在此瀏覽器</footer>
+  <noscript>請啟用 JavaScript 開始練習。</noscript>
+</body>
+</html>
